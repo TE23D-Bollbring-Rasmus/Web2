@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Filmlista — Enkel</title>
+  <link rel="stylesheet" href="https://unpkg.com/@picocss/pico@2.0.3/css/pico.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="contrast" href="#">Filmlista</a>
+    </nav>
+  </header>
+
+  <main class="container" id="home">
+    <h1>Filmlista</h1>
+    <p class="lead">Lägg till filmer med längd i minuter.</p>
+
+    <section id="cards">
+      <h2>Kort</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Tips</h3>
+          <p>Fyll i titel och längd i minuter, tryck Spara.</p>
+        </article>
+
+        <article class="card">
+          <h3>Regel</h3>
+          <p>Längd måste vara ett positivt heltal.</p>
+        </article>
+
+        <article class="card">
+          <h3>Modal</h3>
+          <p>Klicka på en film i listan för att se info i dialog.</p>
+        </article>
+      </div>
+    </section>
+
+    <hr>
+
+<section id="list">
+  <h2>Min filmlista</h2>
+  <ul id="film-list"></ul>
+  <p id="total">0</p>
+</section>
+
+<section id="add">
+  <h2>Lägg till film</h2>
+  <form id="add-form">
+    <label for="title">Titel</label>
+    <input id="title" required>
+
+    <label for="minutes">Längd (min)</label>
+    <input id="minutes" type="number" required>
+
+    <button type="submit">Spara</button>
+  </form>
+</section>
+
+
+    <hr>
+  </main>
+
+  <script defer src="script.js"></script>
+</body>
+</html>
